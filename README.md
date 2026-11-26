@@ -1,3 +1,4 @@
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:070709,40:18181b,100:a3e635&height=220&section=header&text=AISHWARYA%20RAJ&fontSize=65&fontColor=ffffff&animation=fadeIn&fontAlignY=38)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/__aishwarya_raj___?lqvp=N285M2Rjc2RqNzFi) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/aishwarya-raj-85a816389?utm_source=share_via&utm_content=profile&utm_medium=member_android) 
